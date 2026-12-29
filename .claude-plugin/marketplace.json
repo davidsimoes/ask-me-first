@@ -1,0 +1,14 @@
+{
+  "name": "ask-me-first",
+  "owner": {
+    "name": "David Simões"
+  },
+  "description": "Ask Me First: Claude asks only what is yours to decide.",
+  "plugins": [
+    {
+      "name": "ask-me-first",
+      "source": "./",
+      "description": "Claude asks you only what is yours to decide, in a real question box, and handles the rest itself."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {"query": "before you touch the invoicing script, ask me whatever you're unsure about. don't guess what I mean by client costs", "should_trigger": true},
+  {"query": "hold on, this could mean like three different things, check with me before you build anything", "should_trigger": true},
+  {"query": "i want the support queue view to show fewer items but i'm not sure how exactly. interview me first, then do it", "should_trigger": true},
+  {"query": "you're about to assume a lot here. list your assumptions and ask me the ones that matter", "should_trigger": true},
+  {"query": "set up the new newsletter automation, but i haven't decided the details yet so ask me the open questions first", "should_trigger": true},
+  {"query": "before you delete those old CRM deals, confirm with me which ones. i don't want any surprises", "should_trigger": true},
+  {"query": "the spec from my manager is kind of vague on scope. figure out what's ambiguous and ask me", "should_trigger": true},
+  {"query": "what tradeoffs are you silently making in this plan? surface them and let me pick", "should_trigger": true},
+  {"query": "ok i'm back from meetings, where are we on the billing migration and what do you need from me?", "should_trigger": true},
+  {"query": "i'm not sure whether we should migrate the cron jobs to the queue or rewrite them, help me figure out what you'd need to know from me", "should_trigger": true},
+  {"query": "rename the function parse_row to parse_line in scripts/import.py", "should_trigger": false},
+  {"query": "audit this plan hard against reality before we execute it, verify every claim against the code", "should_trigger": false},
+  {"query": "get a second model to review this PRD and tell me where it disagrees with you", "should_trigger": false},
+  {"query": "brainstorm ten ideas for a new productized consulting service", "should_trigger": false},
+  {"query": "write a step-by-step plan a fresh session can run overnight for the database migration", "should_trigger": false},
+  {"query": "what time is my call with the design agency tomorrow", "should_trigger": false},
+  {"query": "wrap up this session, commit and push everything", "should_trigger": false},
+  {"query": "why did you tell me the deploy was done when it wasn't? find the real cause", "should_trigger": false},
+  {"query": "just go ahead and fix the failing test in test_orders.py, no need to check with me", "should_trigger": false},
+  {"query": "are you sure the cache is the problem? what's your evidence", "should_trigger": false}
+]

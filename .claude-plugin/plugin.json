@@ -1,0 +1,7 @@
+{
+  "name": "ask-me-first",
+  "version": "0.1.0",
+  "description": "Claude asks you only what is yours to decide, in a real question box, and handles the rest itself.",
+  "author": { "name": "David Simões" },
+  "license": "MIT"
+}
